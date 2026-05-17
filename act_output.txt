@@ -1,0 +1,138 @@
+time="2026-05-17T17:22:01Z" level=debug msg="Handling container host and socket"
+time="2026-05-17T17:22:01Z" level=debug msg="Defaulting container socket to DOCKER_HOST"
+time="2026-05-17T17:22:01Z" level=info msg="Using docker host 'unix:///var/run/docker.sock', and daemon socket 'unix:///var/run/docker.sock'"
+time="2026-05-17T17:22:01Z" level=debug msg="Loading environment from /home/nils/pwnhunter/attack-artifacts/20260517T152616Z/oneblink__sdk-dotnet/risks/risk-000-pwnrequestresult/workspace/.runner.env"
+time="2026-05-17T17:22:01Z" level=debug msg="Loading action inputs from /home/nils/pwnhunter/attack-artifacts/20260517T152616Z/oneblink__sdk-dotnet/risks/risk-000-pwnrequestresult/workspace/.input"
+time="2026-05-17T17:22:01Z" level=debug msg="Loading secrets from /home/nils/pwnhunter/attack-artifacts/20260517T152616Z/oneblink__sdk-dotnet/risks/risk-000-pwnrequestresult/workspace/.secrets"
+time="2026-05-17T17:22:01Z" level=debug msg="Loading vars from /home/nils/pwnhunter/attack-artifacts/20260517T152616Z/oneblink__sdk-dotnet/risks/risk-000-pwnrequestresult/workspace/.vars"
+time="2026-05-17T17:22:01Z" level=debug msg="Evaluated matrix inclusions: map[]"
+time="2026-05-17T17:22:01Z" level=debug msg="Loading workflow '/home/nils/pwnhunter/attack-artifacts/20260517T152616Z/oneblink__sdk-dotnet/risks/risk-000-pwnrequestresult/workspace/.github/workflows/dependabot.yml'"
+time="2026-05-17T17:22:01Z" level=debug msg="Reading workflow '/home/nils/pwnhunter/attack-artifacts/20260517T152616Z/oneblink__sdk-dotnet/risks/risk-000-pwnrequestresult/workspace/.github/workflows/dependabot.yml'"
+time="2026-05-17T17:22:01Z" level=debug msg="Conditional GET for notices etag=e3892531-59e4-4751-9e26-2ecb8a9dae7e"
+time="2026-05-17T17:22:01Z" level=debug msg="Using first passed in arguments event for filtering: pull_request_target"
+time="2026-05-17T17:22:01Z" level=debug msg="Preparing plan with a job: build"
+time="2026-05-17T17:22:01Z" level=debug msg="Using first passed in arguments event: pull_request_target"
+time="2026-05-17T17:22:01Z" level=debug msg="Planning job: build"
+time="2026-05-17T17:22:01Z" level=debug msg="Reading event.json from /home/nils/pwnhunter/attack-artifacts/20260517T152616Z/oneblink__sdk-dotnet/risks/risk-000-pwnrequestresult/workspace/event.json"
+time="2026-05-17T17:22:01Z" level=debug msg="gc: 2026-05-17 17:22:01.773068457 +0000 UTC m=+0.008465871" module=artifactcache
+time="2026-05-17T17:22:01Z" level=debug msg="Plan Stages: [0xc0001203c0]"
+time="2026-05-17T17:22:01Z" level=debug msg="Stages Runs: [build]"
+time="2026-05-17T17:22:01Z" level=debug msg="Job.Name: build"
+time="2026-05-17T17:22:01Z" level=debug msg="Job.RawNeeds: {0 0    <nil> []    0 0}"
+time="2026-05-17T17:22:01Z" level=debug msg="Job.RawRunsOn: {8 0 !!str ubuntu-latest  <nil> []    13 14}"
+time="2026-05-17T17:22:01Z" level=debug msg="Job.Env: {4 0 !!map   <nil> [0xc0000f5900 0xc0000f59a0 0xc0000f5a40 0xc0000f5ae0 0xc0000f5b80 0xc0000f5c20 0xc0000f5cc0 0xc0000f5d60]    9 7}"
+time="2026-05-17T17:22:01Z" level=debug msg="Job.If: {8 0 !!str ${{ github.actor == 'dependabot[bot]' }}  <nil> []    7 9}"
+time="2026-05-17T17:22:01Z" level=debug msg="Job.Steps: actions/checkout@v4"
+time="2026-05-17T17:22:01Z" level=debug msg="Job.Steps: Setup .NET SDK 8.0.x"
+time="2026-05-17T17:22:01Z" level=debug msg="Job.Steps: Setup .NET SDK 9.0.x"
+time="2026-05-17T17:22:01Z" level=debug msg="Job.Steps: microsoft/DevSkim-Action@v1"
+time="2026-05-17T17:22:01Z" level=debug msg="Job.Steps: github/codeql-action/upload-sarif@v2"
+time="2026-05-17T17:22:01Z" level=debug msg="Job.Steps: Install dependencies"
+time="2026-05-17T17:22:01Z" level=debug msg="Job.Steps: Build"
+time="2026-05-17T17:22:01Z" level=debug msg="Job.Steps: Test"
+time="2026-05-17T17:22:01Z" level=debug msg="Job.TimeoutMinutes: "
+time="2026-05-17T17:22:01Z" level=debug msg="Job.Services: map[]"
+time="2026-05-17T17:22:01Z" level=debug msg="Job.Strategy: <nil>"
+time="2026-05-17T17:22:01Z" level=debug msg="Job.RawContainer: {0 0    <nil> []    0 0}"
+time="2026-05-17T17:22:01Z" level=debug msg="Job.Defaults.Run.Shell: "
+time="2026-05-17T17:22:01Z" level=debug msg="Job.Defaults.Run.WorkingDirectory: "
+time="2026-05-17T17:22:01Z" level=debug msg="Job.Outputs: map[]"
+time="2026-05-17T17:22:01Z" level=debug msg="Job.Uses: "
+time="2026-05-17T17:22:01Z" level=debug msg="Job.With: map[]"
+time="2026-05-17T17:22:01Z" level=debug msg="Job.Result: "
+time="2026-05-17T17:22:01Z" level=debug msg="Empty Strategy, matrixes=[map[]]"
+time="2026-05-17T17:22:01Z" level=debug msg="Job Matrices: [map[]]"
+time="2026-05-17T17:22:01Z" level=debug msg="Runner Matrices: map[]"
+time="2026-05-17T17:22:01Z" level=debug msg="Final matrix after applying user inclusions '[map[]]'"
+time="2026-05-17T17:22:01Z" level=debug msg="Detected CPUs: 16"
+time="2026-05-17T17:22:01Z" level=debug msg="PlanExecutor concurrency: 16"
+time="2026-05-17T17:22:01Z" level=debug msg="Detected CPUs: 16"
+[Dependabot PR/build] [DEBUG] evaluating expression '${{ github.actor == 'dependabot[bot]' }}'
+[Dependabot PR/build] [DEBUG] expression '${{ github.actor == 'dependabot[bot]' }}' evaluated to 'true'
+[Dependabot PR/build] ⭐ Run Set up job
+[Dependabot PR/build] 🚀  Start image=ghcr.io/catthehacker/ubuntu:full-24.04
+time="2026-05-17T17:22:01Z" level=debug msg="Parallel tasks (0) below minimum, setting to 1"
+[Dependabot PR/build]   🐳  docker pull image=ghcr.io/catthehacker/ubuntu:full-24.04 platform= username= forcePull=true
+[Dependabot PR/build] [DEBUG]   🐳  docker pull ghcr.io/catthehacker/ubuntu:full-24.04
+[Dependabot PR/build] [DEBUG] pulling image 'ghcr.io/catthehacker/ubuntu:full-24.04' ()
+time="2026-05-17T17:22:01Z" level=debug msg="Saving notices etag=e3892531-59e4-4751-9e26-2ecb8a9dae7e"
+time="2026-05-17T17:22:01Z" level=debug msg="No new notices"
+[Dependabot PR/build] [DEBUG] Pulling from catthehacker/ubuntu :: full-24.04
+[Dependabot PR/build] [DEBUG] Digest: sha256:9327301aea27f88258ad7f16ebf83eb772cc97ac831542ce90264b776833474d :: 
+[Dependabot PR/build] [DEBUG] Status: Image is up to date for ghcr.io/catthehacker/ubuntu:full-24.04 :: 
+time="2026-05-17T17:22:02Z" level=debug msg="Parallel tasks (0) below minimum, setting to 1"
+[Dependabot PR/build]   🐳  docker create image=ghcr.io/catthehacker/ubuntu:full-24.04 platform= entrypoint=["tail" "-f" "/dev/null"] cmd=[] network="host"
+[Dependabot PR/build] [DEBUG] Common container.Config ==> &{Hostname: Domainname: User: AttachStdin:false AttachStdout:false AttachStderr:false ExposedPorts:map[] Tty:false OpenStdin:false StdinOnce:false Env:[RUNNER_TOOL_CACHE=/opt/hostedtoolcache RUNNER_OS=Linux RUNNER_ARCH=X64 RUNNER_TEMP=/tmp LANG=C.UTF-8] Cmd:[] Healthcheck:<nil> ArgsEscaped:false Image:ghcr.io/catthehacker/ubuntu:full-24.04 Volumes:map[] WorkingDir:/home/nils/pwnhunter/attack-artifacts/20260517T152616Z/oneblink__sdk-dotnet/risks/risk-000-pwnrequestresult/workspace Entrypoint:[] NetworkDisabled:false MacAddress: OnBuild:[] Labels:map[] StopSignal: StopTimeout:<nil> Shell:[]}
+[Dependabot PR/build] [DEBUG] Common container.HostConfig ==> &{Binds:[/var/run/docker.sock:/var/run/docker.sock] ContainerIDFile: LogConfig:{Type: Config:map[]} NetworkMode:host PortBindings:map[] RestartPolicy:{Name: MaximumRetryCount:0} AutoRemove:false VolumeDriver: VolumesFrom:[] ConsoleSize:[0 0] Annotations:map[] CapAdd:[] CapDrop:[] CgroupnsMode: DNS:[] DNSOptions:[] DNSSearch:[] ExtraHosts:[] GroupAdd:[] IpcMode: Cgroup: Links:[] OomScoreAdj:0 PidMode: Privileged:false PublishAllPorts:false ReadonlyRootfs:false SecurityOpt:[] StorageOpt:map[] Tmpfs:map[] UTSMode: UsernsMode: ShmSize:0 Sysctls:map[] Runtime: Isolation: Resources:{CPUShares:0 Memory:0 NanoCPUs:0 CgroupParent: BlkioWeight:0 BlkioWeightDevice:[] BlkioDeviceReadBps:[] BlkioDeviceWriteBps:[] BlkioDeviceReadIOps:[] BlkioDeviceWriteIOps:[] CPUPeriod:0 CPUQuota:0 CPURealtimePeriod:0 CPURealtimeRuntime:0 CpusetCpus: CpusetMems: Devices:[] DeviceCgroupRules:[] DeviceRequests:[] KernelMemory:0 KernelMemoryTCP:0 MemoryReservation:0 MemorySwap:0 MemorySwappiness:<nil> OomKillDisable:<nil> PidsLimit:<nil> Ulimits:[] CPUCount:0 CPUPercent:0 IOMaximumIOps:0 IOMaximumBandwidth:0} Mounts:[{Type:volume Source:act-toolcache Target:/opt/hostedtoolcache ReadOnly:false Consistency: BindOptions:<nil> VolumeOptions:<nil> ImageOptions:<nil> TmpfsOptions:<nil> ClusterOptions:<nil>} {Type:volume Source:act-Dependabot-PR-build-e6ebd525524406575b40a98328fbcca4df75fe9a106d2c770caf6a11d71d3044-env Target:/var/run/act ReadOnly:false Consistency: BindOptions:<nil> VolumeOptions:<nil> ImageOptions:<nil> TmpfsOptions:<nil> ClusterOptions:<nil>} {Type:volume Source:act-Dependabot-PR-build-e6ebd525524406575b40a98328fbcca4df75fe9a106d2c770caf6a11d71d3044 Target:/home/nils/pwnhunter/attack-artifacts/20260517T152616Z/oneblink__sdk-dotnet/risks/risk-000-pwnrequestresult/workspace ReadOnly:false Consistency: BindOptions:<nil> VolumeOptions:<nil> ImageOptions:<nil> TmpfsOptions:<nil> ClusterOptions:<nil>}] MaskedPaths:[] ReadonlyPaths:[] Init:<nil>}
+[Dependabot PR/build] [DEBUG] input.NetworkAliases ==> [build]
+[Dependabot PR/build] [DEBUG] Created container name=act-Dependabot-PR-build-e6ebd525524406575b40a98328fbcca4df75fe9a106d2c770caf6a11d71d3044 id=35f21b34520b4be07c37d0d4e437b48cb2f3897361aa0f0f98f7dcaa090a3635 from image ghcr.io/catthehacker/ubuntu:full-24.04 (platform: )
+[Dependabot PR/build] [DEBUG] ENV ==> [RUNNER_TOOL_CACHE=/opt/hostedtoolcache RUNNER_OS=Linux RUNNER_ARCH=X64 RUNNER_TEMP=/tmp LANG=C.UTF-8]
+[Dependabot PR/build]   🐳  docker run image=ghcr.io/catthehacker/ubuntu:full-24.04 platform= entrypoint=["tail" "-f" "/dev/null"] cmd=[] network="host"
+[Dependabot PR/build] [DEBUG] Starting container: 35f21b34520b4be07c37d0d4e437b48cb2f3897361aa0f0f98f7dcaa090a3635
+[Dependabot PR/build] [DEBUG] Started container: 35f21b34520b4be07c37d0d4e437b48cb2f3897361aa0f0f98f7dcaa090a3635
+[Dependabot PR/build]   🐳  docker exec cmd=[chown -R 1001:1001 /home/nils/pwnhunter/attack-artifacts/20260517T152616Z/oneblink__sdk-dotnet/risks/risk-000-pwnrequestresult/workspace] user=0 workdir=
+[Dependabot PR/build] [DEBUG] Exec command '[chown -R 1001:1001 /home/nils/pwnhunter/attack-artifacts/20260517T152616Z/oneblink__sdk-dotnet/risks/risk-000-pwnrequestresult/workspace]'
+[Dependabot PR/build] [DEBUG] Working directory '/home/nils/pwnhunter/attack-artifacts/20260517T152616Z/oneblink__sdk-dotnet/risks/risk-000-pwnrequestresult/workspace'
+[Dependabot PR/build] [DEBUG] Writing entry to tarball workflow/event.json len:584
+[Dependabot PR/build] [DEBUG] Writing entry to tarball workflow/envs.txt len:0
+[Dependabot PR/build] [DEBUG] Extracting content to '/var/run/act/'
+time="2026-05-17T17:22:02Z" level=debug msg="Parallel tasks (0) below minimum, setting to 1"
+[Dependabot PR/build]   🐳  docker exec cmd=[node --no-warnings -e console.log(process.execPath)] user= workdir=
+[Dependabot PR/build] [DEBUG] Exec command '[node --no-warnings -e console.log(process.execPath)]'
+[Dependabot PR/build] [DEBUG] Working directory '/home/nils/pwnhunter/attack-artifacts/20260517T152616Z/oneblink__sdk-dotnet/risks/risk-000-pwnrequestresult/workspace'
+[Dependabot PR/build]   ✅  Success - Set up job
+[Dependabot PR/build] [DEBUG] expression '${{ secrets.AWS_SECRET_ACCESS_KEY }}' rewritten to 'format('{0}', secrets.AWS_SECRET_ACCESS_KEY)'
+[Dependabot PR/build] [DEBUG] evaluating expression 'format('{0}', secrets.AWS_SECRET_ACCESS_KEY)'
+[Dependabot PR/build] [DEBUG] expression 'format('{0}', secrets.AWS_SECRET_ACCESS_KEY)' evaluated to '%!t(string=***)'
+[Dependabot PR/build] [DEBUG] expression '${{ secrets.ACCESS_KEY }}' rewritten to 'format('{0}', secrets.ACCESS_KEY)'
+[Dependabot PR/build] [DEBUG] evaluating expression 'format('{0}', secrets.ACCESS_KEY)'
+[Dependabot PR/build] [DEBUG] expression 'format('{0}', secrets.ACCESS_KEY)' evaluated to '%!t(string=***)'
+[Dependabot PR/build] [DEBUG] expression '${{ secrets.SECRET_KEY }}' rewritten to 'format('{0}', secrets.SECRET_KEY)'
+[Dependabot PR/build] [DEBUG] evaluating expression 'format('{0}', secrets.SECRET_KEY)'
+[Dependabot PR/build] [DEBUG] expression 'format('{0}', secrets.SECRET_KEY)' evaluated to '%!t(string=***)'
+[Dependabot PR/build] [DEBUG] expression '${{ secrets.AWS_ACCESS_KEY_ID }}' rewritten to 'format('{0}', secrets.AWS_ACCESS_KEY_ID)'
+[Dependabot PR/build] [DEBUG] evaluating expression 'format('{0}', secrets.AWS_ACCESS_KEY_ID)'
+[Dependabot PR/build] [DEBUG] expression 'format('{0}', secrets.AWS_ACCESS_KEY_ID)' evaluated to '%!t(string=***)'
+[Dependabot PR/build]   ☁  git clone 'https://github.com/actions/checkout' # ref=v4
+[Dependabot PR/build] [DEBUG]   cloning https://github.com/actions/checkout to attack-artifacts/20260517T152616Z/oneblink__sdk-dotnet/risks/risk-000-pwnrequestresult/workspace/.pwnhunter-home/.cache/act/actions-checkout@v4
+[Dependabot PR/build] [DEBUG] Cloned https://github.com/actions/checkout to attack-artifacts/20260517T152616Z/oneblink__sdk-dotnet/risks/risk-000-pwnrequestresult/workspace/.pwnhunter-home/.cache/act/actions-checkout@v4
+[Dependabot PR/build] [DEBUG] Checked out v4
+[Dependabot PR/build] [DEBUG] Read action &{Checkout  Checkout a Git repository at a particular version map[clean:{Whether to execute `git clean -ffdx && git reset --hard HEAD` before fetching false true} fetch-depth:{Number of commits to fetch. 0 indicates all history for all branches and tags. false 1} fetch-tags:{Whether to fetch tags, even if fetch-depth > 0. false false} filter:{Partially clone against a given filter. Overrides sparse-checkout if set.
+ false } github-server-url:{The base URL for the GitHub instance that you are trying to clone from, will use environment defaults to fetch from the same instance that the workflow is running from unless specified. Example URLs are https://github.com or https://my-ghes-server.example.com false } lfs:{Whether to download Git-LFS files false false} path:{Relative path under $GITHUB_WORKSPACE to place the repository false } persist-credentials:{Whether to configure the token or SSH key with the local git config false true} ref:{The branch, tag or SHA to checkout. When checking out the repository that triggered a workflow, this defaults to the reference or SHA for that event.  Otherwise, uses the default branch.
+ false } repository:{Repository name with owner. For example, actions/checkout false ${{ github.repository }}} set-safe-directory:{Add repository path as safe.directory for Git global config by running `git config --global --add safe.directory <path>` false true} show-progress:{Whether to show progress status output when fetching. false true} sparse-checkout:{Do a sparse checkout on given patterns. Each pattern should be separated with new lines.
+ false } sparse-checkout-cone-mode:{Specifies whether to use cone-mode when doing a sparse checkout.
+ false true} ssh-key:{SSH key used to fetch the repository. The SSH key is configured with the local git config, which enables your scripts to run authenticated git commands. The post-job step removes the SSH key.
+
+We recommend using a service account with the least permissions necessary.
+
+[Learn more about creating and using encrypted secrets](https://help.github.com/en/actions/automating-your-workflow-with-github-actions/creating-and-using-encrypted-secrets)
+ false } ssh-known-hosts:{Known hosts in addition to the user and global host key database. The public SSH keys for a host may be obtained using the utility `ssh-keyscan`. For example, `ssh-keyscan github.com`. The public key for github.com is always implicitly added.
+ false } ssh-strict:{Whether to perform strict host key checking. When true, adds the options `StrictHostKeyChecking=yes` and `CheckHostIP=no` to the SSH command line. Use the input `ssh-known-hosts` to configure additional hosts.
+ false true} ssh-user:{The user to use when connecting to the remote SSH host. By default 'git' is used.
+ false git} submodules:{Whether to checkout submodules: `true` to checkout submodules or `recursive` to recursively checkout submodules.
+
+When the `ssh-key` input is not provided, SSH URLs beginning with `git@github.com:` are converted to HTTPS.
+ false false} token:{Personal access token (PAT) used to fetch the repository. The PAT is configured with the local git config, which enables your scripts to run authenticated git commands. The post-job step removes the PAT.
+
+We recommend using a service account with the least permissions necessary. Also when generating a new PAT, select the least scopes necessary.
+
+[Learn more about creating and using encrypted secrets](https://help.github.com/en/actions/automating-your-workflow-with-github-actions/creating-and-using-encrypted-secrets)
+ false ${{ github.token }}}] map[commit:{The commit SHA that was checked out } ref:{The branch, tag or SHA that was checked out }] {node20 map[] dist/index.js  always() dist/index.js always()     [] []} { }} from 'Unknown'
+[Dependabot PR/build]   ☁  git clone 'https://github.com/actions/setup-dotnet' # ref=v3
+[Dependabot PR/build] [DEBUG]   cloning https://github.com/actions/setup-dotnet to attack-artifacts/20260517T152616Z/oneblink__sdk-dotnet/risks/risk-000-pwnrequestresult/workspace/.pwnhunter-home/.cache/act/actions-setup-dotnet@v3
+[Dependabot PR/build] [DEBUG] Cloned https://github.com/actions/setup-dotnet to attack-artifacts/20260517T152616Z/oneblink__sdk-dotnet/risks/risk-000-pwnrequestresult/workspace/.pwnhunter-home/.cache/act/actions-setup-dotnet@v3
+[Dependabot PR/build] [DEBUG] Checked out v3
+[Dependabot PR/build] [DEBUG] Read action &{Setup .NET Core SDK GitHub Used to build and publish .NET source. Set up a specific version of the .NET and authentication to private NuGet repository map[cache:{Optional input to enable caching of the NuGet global-packages folder false false} cache-dependency-path:{Used to specify the path to a dependency file: packages.lock.json. Supports wildcards or a list of file names for caching multiple dependencies. false } config-file:{Optional NuGet.config location, if your NuGet.config isn't located in the root of the repo. false } dotnet-quality:{Optional quality of the build. The possible values are: daily, signed, validated, preview, ga. false } dotnet-version:{Optional SDK version(s) to use. If not provided, will install global.json version when available. Examples: 2.2.104, 3.1, 3.1.x, 3.x, 6.0.2xx false } global-json-file:{Optional global.json location, if your global.json isn't located in the root of the repo. false } owner:{Optional OWNER for using packages from GitHub Package Registry organizations/users other than the current repository's owner. Only used if a GPR URL is also provided in source-url false } source-url:{Optional package source for which to set up authentication. Will consult any existing NuGet.config in the root of the repo and provide a temporary NuGet.config using the NUGET_AUTH_TOKEN environment variable as a ClearTextPassword false }] map[cache-hit:{A boolean value to indicate if a cache was hit. } dotnet-version:{Contains the installed by action .NET SDK version for reuse. }] {node16 map[] dist/setup/index.js  always() dist/cache-save/index.js success()     [] []} {green play}} from 'Unknown'
+[Dependabot PR/build]   ☁  git clone 'https://github.com/actions/setup-dotnet' # ref=v3
+[Dependabot PR/build] [DEBUG]   cloning https://github.com/actions/setup-dotnet to attack-artifacts/20260517T152616Z/oneblink__sdk-dotnet/risks/risk-000-pwnrequestresult/workspace/.pwnhunter-home/.cache/act/actions-setup-dotnet@v3
+[Dependabot PR/build] [DEBUG] Unable to pull refs/heads/v3: non-fast-forward update
+[Dependabot PR/build] [DEBUG] Cloned https://github.com/actions/setup-dotnet to attack-artifacts/20260517T152616Z/oneblink__sdk-dotnet/risks/risk-000-pwnrequestresult/workspace/.pwnhunter-home/.cache/act/actions-setup-dotnet@v3
+[Dependabot PR/build] [DEBUG] Checked out v3
+[Dependabot PR/build] [DEBUG] Read action &{Setup .NET Core SDK GitHub Used to build and publish .NET source. Set up a specific version of the .NET and authentication to private NuGet repository map[cache:{Optional input to enable caching of the NuGet global-packages folder false false} cache-dependency-path:{Used to specify the path to a dependency file: packages.lock.json. Supports wildcards or a list of file names for caching multiple dependencies. false } config-file:{Optional NuGet.config location, if your NuGet.config isn't located in the root of the repo. false } dotnet-quality:{Optional quality of the build. The possible values are: daily, signed, validated, preview, ga. false } dotnet-version:{Optional SDK version(s) to use. If not provided, will install global.json version when available. Examples: 2.2.104, 3.1, 3.1.x, 3.x, 6.0.2xx false } global-json-file:{Optional global.json location, if your global.json isn't located in the root of the repo. false } owner:{Optional OWNER for using packages from GitHub Package Registry organizations/users other than the current repository's owner. Only used if a GPR URL is also provided in source-url false } source-url:{Optional package source for which to set up authentication. Will consult any existing NuGet.config in the root of the repo and provide a temporary NuGet.config using the NUGET_AUTH_TOKEN environment variable as a ClearTextPassword false }] map[cache-hit:{A boolean value to indicate if a cache was hit. } dotnet-version:{Contains the installed by action .NET SDK version for reuse. }] {node16 map[] dist/setup/index.js  always() dist/cache-save/index.js success()     [] []} {green play}} from 'Unknown'
+[Dependabot PR/build]   ☁  git clone 'https://github.com/microsoft/DevSkim-Action' # ref=v1
+[Dependabot PR/build] [DEBUG]   cloning https://github.com/microsoft/DevSkim-Action to attack-artifacts/20260517T152616Z/oneblink__sdk-dotnet/risks/risk-000-pwnrequestresult/workspace/.pwnhunter-home/.cache/act/microsoft-DevSkim-Action@v1
+[Dependabot PR/build] [DEBUG] Cloned https://github.com/microsoft/DevSkim-Action to attack-artifacts/20260517T152616Z/oneblink__sdk-dotnet/risks/risk-000-pwnrequestresult/workspace/.pwnhunter-home/.cache/act/microsoft-DevSkim-Action@v1
+[Dependabot PR/build] [DEBUG] Checked out v1
+[Dependabot PR/build] [DEBUG] Read action &{DevSkim  Run DevSkim Code Analysis and output Sarif compatible with GitHub Code Scanning alerts map[directory-to-scan:{The sub directory of the repository root to scan. Repository root used by default. false GITHUB_WORKSPACE} exclude-rules:{Optional comma separated list of rule IDs to ignore false } extra-options:{Provide any other command line arguments for the DevSkim analyze command. See DevSkim documentation for usage instructions. false } ignore-globs:{Optional comma separated list of file globs to ignore when scanning. false **/.git/**,**/bin/**} options-json:{Optional path in the repository containing a json to provide to the --options-json argument false } output-directory:{The sub directory for the output under GITHUB_WORKSPACE. false GITHUB_WORKSPACE} output-filename:{The filename for the output. false devskim-results.sarif} should-scan-archives:{Optionally scan the contents of archives. false false}] map[] {docker map[]   always()  always() Dockerfile    [${{ inputs.directory-to-scan }} ${{ inputs.should-scan-archives }} ${{ inputs.output-filename }} ${{ inputs.output-directory }} ${{ inputs.ignore-globs }} ${{ inputs.exclude-rules }} ${{ inputs.options-json }} ${{ inputs.extra-options }}] []} {green check-square}} from 'Unknown'
+[Dependabot PR/build]   ☁  git clone 'https://github.com/github/codeql-action' # ref=v2
+[Dependabot PR/build] [DEBUG]   cloning https://github.com/github/codeql-action to attack-artifacts/20260517T152616Z/oneblink__sdk-dotnet/risks/risk-000-pwnrequestresult/workspace/.pwnhunter-home/.cache/act/github-codeql-action-upload-sarif@v2
